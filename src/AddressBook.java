@@ -10,5 +10,16 @@ public class AddressBook {
         System.out.println("Contact Added Successfully");
 
     }
+    public void editContact(String name,String newCity){
+
+        for(Contact contact:contacts){
+
+            if(contact.firstName.equals(name)){
+                contact.city=newCity;
+                System.out.println("Contact Updated");
+            }
+
+        }
+    }
 
 }
