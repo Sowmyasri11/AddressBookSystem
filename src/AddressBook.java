@@ -20,6 +20,14 @@ public class AddressBook {
             }
 
         }
+
+    }
+    public void deleteContact(String name){
+
+        contacts.removeIf(contact -> contact.firstName.equals(name));
+
+        System.out.println("Contact Deleted");
+
     }
 
 }
