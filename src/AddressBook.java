@@ -28,9 +28,9 @@ public class AddressBook {
         }
         System.out.println("Contact not found");
     }
-    public void deleteContact(String name){
+    public void deleteContact(String firstName, String lastName){
 
-        contacts.removeIf(contact -> contact.firstName.equals(name));
+        contacts.removeIf(contact -> contact.firstName.equals(firstName) && contact.lastName.equals(lastName));
 
         System.out.println("Contact Deleted");
 

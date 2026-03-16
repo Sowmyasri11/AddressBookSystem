@@ -98,8 +98,11 @@ public class AddressBookMain {
 
     private static void deleteContact(Scanner sc, AddressBook addressBook) {
         System.out.println("Enter First Name of contact to delete");
-        String name = sc.nextLine();
+        String firstName = sc.nextLine();
 
-        addressBook.deleteContact(name);
+        System.out.println("Enter Last Name of contact to delete");
+        String lastName = sc.nextLine();
+
+        addressBook.deleteContact(firstName, lastName);
     }
 }
