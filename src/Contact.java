@@ -1,13 +1,13 @@
 public class Contact {
 
-    String firstName;
-    private String lastName;
-    private String address;
-    String city;
-    private String state;
-    private int zip;
-    private String phone;
-    private String email;
+    public String firstName;
+    public String lastName;
+    public String address;
+    public String city;
+    public String state;
+    public int zip;
+    public String phone;
+    public String email;
 
     public Contact(String firstName,String lastName,String address,
                    String city,String state,int zip,String phone,String email){
